@@ -1,0 +1,156 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "tsion ketema",
+      "email": "tsionketema141@gmail.com",
+      "isVerified": false,
+      "otp": "778840",
+      "otp_expires": 1775473881389
+    },
+    {
+      "id": 2,
+      "name": "tsion ketema",
+      "email": "tsionketema1413@gmail.com",
+      "isVerified": true,
+      "otp": null,
+      "otp_expires": null,
+      "password": "$2a$12$JqSya5ClZus6LislXDBhQuoQ4KudzOzqTRwAK98Gw5YWJ9BNKWfvy",
+      "role": "citizen"
+    },
+    {
+      "id": 3,
+      "name": "tsion ketema",
+      "email": "tsiyonketema7@gmail.com",
+      "isVerified": true,
+      "otp": null,
+      "otp_expires": null,
+      "password": "$2a$12$q076Z69NvUiAlR9F25H5Gek0NkKtG90NfJmr8aukJfr7oSmQA0rze",
+      "role": "citizen"
+    },
+    {
+      "id": 4,
+      "name": "erwef",
+      "email": "feyrozi7.75@gmail.com",
+      "isVerified": true,
+      "otp": null,
+      "otp_expires": null,
+      "password": "$2a$12$a4ldym6u7274htKkHIdtjuRTGeZU8e5FyHjNKFmbygHz5dQECdSqm",
+      "role": "citizen"
+    },
+    {
+      "id": 5,
+      "name": "tsu",
+      "email": "tsiyonketema75@gmail.com",
+      "isVerified": true,
+      "otp": null,
+      "otp_expires": null,
+      "password": "$2a$12$k7RdxAKhy9bzpV0UgThx1e3m1JhJGfDBfditzwwxigGhf7uDM1rT6",
+      "role": "citizen"
+    },
+    {
+      "id": 6,
+      "name": "tsu",
+      "email": "tsiyonketema755@gmail.com",
+      "isVerified": true,
+      "otp": null,
+      "otp_expires": null,
+      "password": "$2a$12$jJKOKdLn9fnB0dfgc9X12.HGauKtBi3j/zFibMj2qlQV25Eaacrwy",
+      "role": "citizen"
+    },
+    {
+      "id": 7,
+      "name": "tsu",
+      "email": "tsiyonketema775@gmail.com",
+      "isVerified": true,
+      "otp": null,
+      "otp_expires": null,
+      "password": "$2a$12$mDVe/.Ixg8h8wXRacTqOJ.jIx5cFiKMnJvDOhfe7Sgtl5CIDU1HRG",
+      "role": "citizen"
+    },
+    {
+      "id": 8,
+      "name": "Elham Feysel",
+      "email": "elhamfeysel3@gmail.com",
+      "isVerified": true,
+      "otp": null,
+      "otp_expires": null,
+      "password": "$2a$12$CYwg/oAprlnTPOcB1cJsNus4hmxy93A3JiWtvJEPjVu8zE63GhmMm",
+      "role": "citizen"
+    },
+    {
+      "id": 9,
+      "name": "eluti1st@gmail.com",
+      "email": "elu@gmail.com",
+      "isVerified": true,
+      "otp": null,
+      "otp_expires": null,
+      "password": "$2a$12$MAKv3Z8qJhWV/gTfhM81OO3Ar.vzayWYdXhIB.7cvBmlZF/q2DjZK",
+      "role": "citizen",
+      "avatar": "http://localhost:5000/uploads/avatars/avatar-1778029153897.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Elham Feysel Hussien",
+      "email": "eluti1st@gmail.com",
+      "isVerified": true,
+      "otp": null,
+      "otp_expires": null,
+      "password": "$2a$12$yIxDKnGdAujIfxfS2Mp6QupvXHbHDau9gKbQQBIafXMHGjufPS3YW",
+      "role": "citizen",
+      "avatar": "http://localhost:5000/uploads/avatars/avatar-1778067915827.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Elham Feysel",
+      "email": "elhamfeysel33@gmail.com",
+      "isVerified": true,
+      "otp": null,
+      "otp_expires": null,
+      "password": "$2a$12$JyH/l5tR7Iu/7mJF9R6DDeGcxJKnxa3VTVNmalfsSLoppqCC1ojv2",
+      "role": "citizen"
+    },
+    {
+      "id": 12,
+      "name": "ee ff",
+      "email": "abc@gmail.com",
+      "isVerified": true,
+      "otp": null,
+      "otp_expires": null,
+      "phone": "0987656789",
+      "city": "ff",
+      "streetAddress": "rr",
+      "homeNumber": "11",
+      "password": "$2a$12$WbJ9Wx0eEs1wokZXT/OSgubdFo/zGPGEvRKDen5ypSfDQs0XZ8S9.",
+      "role": "citizen"
+    },
+    {
+      "id": 13,
+      "name": "Elham Feysel",
+      "email": "elhamf@gmail.com",
+      "isVerified": true,
+      "otp": null,
+      "otp_expires": null,
+      "phone": "0914056178",
+      "city": "aa",
+      "streetAddress": "dd",
+      "homeNumber": "333",
+      "password": "$2a$12$7roHb9mxRznuOitSsTjLJeXNDFTfchrbicfWXA7F3/Ir5ywyV5YR.",
+      "role": "citizen"
+    },
+    {
+      "id": 14,
+      "name": "dd",
+      "email": "dd@gmail.com",
+      "isVerified": true,
+      "otp": null,
+      "otp_expires": null,
+      "phone": "0912345678",
+      "latitude": 8.565316915844951,
+      "longitude": 39.292259888643315,
+      "password": "$2a$12$P3ETXb73W3uKNoxzJVTO.e5sVm4XmIYrRSjbf9i94eYE6yBjO0dXa",
+      "role": "citizen"
+    }
+  ],
+  "nextId": 15
+}
